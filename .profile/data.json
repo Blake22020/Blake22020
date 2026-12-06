@@ -1,7 +1,7 @@
 {
- "key": "b8e9b085",
+ "key": "7dfb8a7d",
  "stars": 20,
- "contributions": 377,
+ "contributions": 389,
  "repos": 23,
  "followers": 8,
  "languages": [
@@ -18,16 +18,16 @@
    206052
   ],
   [
-   "CSS",
-   141677
+   "JavaScript",
+   145061
   ],
   [
-   "JavaScript",
-   137800
+   "CSS",
+   142424
   ],
   [
    "HTML",
-   110462
+   111660
   ],
   [
    "C++",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 12,
     "day": 6,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 66
  },
  "pins": [
