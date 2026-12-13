@@ -1,7 +1,7 @@
 {
- "key": "468ee364",
+ "key": "7687bba4",
  "stars": 20,
- "contributions": 361,
+ "contributions": 363,
  "repos": 24,
  "followers": 8,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "TypeScript",
-   244289
+   256385
   ],
   [
    "Kotlin",
@@ -19,7 +19,7 @@
   ],
   [
    "CSS",
-   166802
+   164506
   ],
   [
    "JavaScript",
@@ -27,7 +27,7 @@
   ],
   [
    "HTML",
-   111957
+   112321
   ],
   [
    "C++",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 0,
-    "day": 22,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 23,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 24,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 25,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 26,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 27,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 28,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -141,10 +104,23 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 4,
     "day": 12,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
