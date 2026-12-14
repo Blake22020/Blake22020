@@ -1,9 +1,9 @@
 {
- "key": "f1af4924",
+ "key": "8932d10d",
  "stars": 20,
- "contributions": 367,
+ "contributions": 356,
  "repos": 24,
- "followers": 8,
+ "followers": 7,
  "languages": [
   [
    "QML",
@@ -11,7 +11,7 @@
   ],
   [
    "TypeScript",
-   256385
+   263317
   ],
   [
    "Kotlin",
@@ -19,11 +19,11 @@
   ],
   [
    "CSS",
-   164506
+   165767
   ],
   [
    "Java",
-   160930
+   163850
   ],
   [
    "JavaScript",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 4,
+    "c": 7,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
