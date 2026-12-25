@@ -1,5 +1,5 @@
 {
- "key": "fee15f79",
+ "key": "d742af18",
  "stars": 20,
  "contributions": 358,
  "repos": 24,
@@ -133,9 +133,13 @@
    {
     "c": 2,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
